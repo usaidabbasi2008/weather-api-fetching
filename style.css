@@ -1,0 +1,123 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+     input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 50%;
+    font-size: 16px;
+}
+
+
+     .card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.1);
+    height: 60vh;
+    width: 50vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+background: rgba(255, 255, 255, 0.1);
+color: #fff;
+
+}
+
+
+
+
+
+      body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+background: #020024;
+background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(0, 0, 0, 1) 35%, rgba(0, 212, 255, 1) 100%);}
+
+
+.search button {
+    padding: 10px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+
+     .container {
+    perspective: 1000px;
+}
+
+.card {
+    position: relative;
+    width: 50vh;
+    height: 60vh;
+    transform-style: preserve-3d;
+    transition: transform 1s;
+}
+
+.front,
+.back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+}
+
+.front {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+
+
+
+}
+
+.back {
+    transform: rotateY(180deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    gap: calc(30% / 3);
+}
+
+#back{
+        padding: 10px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+.icon{
+    
+    
+    color: #ff7300;
+}
+
+
+input:focus {
+    outline: none;
+    border: 2px solid #007BFF; }
